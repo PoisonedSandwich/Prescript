@@ -25,5 +25,12 @@ hermes = [
     "Walk around one obstacle instead of past it.",
     "If offered a choice, refuse once before answering.",
     "The seventh object you touch today must be thanked.",
-    "For the next 7 years, do not disclose your age to strangers"
+    "For the next 7 years, do not disclose your age to strangers",
+    "If possible, do 20 push ups.",
+    "Buy or make a small gift for someone you don't know, and give it to them without saying a word.",
+    "If you see a dog, pet it.",
+    "Find and take a picture of an insect, then eat it."
+    "Write a poem."
+    "Mindlessly stroll around a room for 20 seconds exactly."
+    "Go to the grocery store, find the fruit section, and buy 10 grapes."
     ]
